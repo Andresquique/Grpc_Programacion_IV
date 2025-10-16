@@ -1,0 +1,22 @@
+syntax = "proto3";
+
+option csharp_namespace = "Calculadora";
+
+package Calculadora;
+s
+// The greeting service definition.
+service Calculadora {
+  // Sends a greeting
+  rpc Sumar (SumarRequest) returns (SumarReply);
+}
+
+// The request message containing the user's name.
+message SumarRequest {
+  float numero1 = 1;
+  float numero2 = 2;
+}
+
+// The response message containing the greetings.
+message SumarReply {
+  float resultado = 1;
+}

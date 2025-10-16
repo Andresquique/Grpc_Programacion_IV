@@ -1,0 +1,23 @@
+syntax = "proto3";
+
+option csharp_namespace = "CalculadoraApi";
+
+package calculadora;
+
+// The greeting service definition.
+service Calculadora {
+  // Sends a greeting
+  rpc Suma (OperacionRequest) returns (OperacionReply);
+  rpc Resta (OperacionRequest) returns (OperacionReply);
+}
+
+// The request message containing the user's name.
+message OperacionRequest {
+  float Numero1 = 1;
+  float Numero2 = 2;
+}
+
+// The response message containing the greetings.
+message OperacionReply {
+  float Resultado = 1;
+}
